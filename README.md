@@ -33,13 +33,13 @@ I'm a university student based in Angola, passionate about building robust backe
 
 > The following projects are learning projects / in development. They are **not completed or production-ready** — they represent my ongoing learning journey in backend Python development.
 
-### [Estagiar](https://github.com/GilsonDeBrito)
+### [Estagiar](https://github.com/GilsonDeBrito/API_gestao_estagios.git)
 > **Internship management system** — A project for managing internship programs, built as a learning exercise in backend development.
 
-### [TaskManager](https://github.com/GilsonDeBrito)
+### [TaskManager](https://github.com/GilsonDeBrito/API_taskmanager.git))
 > **Task management application** — A task management tool developed to learn and practice Python backend concepts.
 
-### [Users API](https://github.com/GilsonDeBrito)
+### [Users API](https://github.com/GilsonDeBrito/API.git)
 > **User management API** — A REST API for user management, created as a learning project to practice building RESTful services.
 
 ---
